@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <div align="center">
-  <a href="https://elfilaliamin.com">
+  <a href="https://elfilaiamin.online/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=720&height=50&lines=I+build+and+self-host+production+web+apps+%F0%9F%9A%80;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;Docker+%C2%B7+Nginx+%C2%B7+Cloudflare+Zero+Trust;From+PLCs+and+electromechanics+to+clean+code+%E2%9A%99%EF%B8%8F;Open+to+junior+full-stack+%2F+backend+roles+%F0%9F%8E%AF" alt="Typing SVG" />
   </a>
 </div>
